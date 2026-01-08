@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+<style>
+    body{
+        overflow-x: hidden;
+    }
+</style>
+<body>
+     <nav class="bg-light-200  sm:mx-[150px]">
+        <div class="max-w-7xl">
+            <div class="flex justify-between items-center h-16">
+                <div>
+                    <img src="IMG_20251210_221053_858-removebg-preview.png" class="w-[50px] h-[40px]" alt="">
+                    <p>cietra</p>
+                </div>
+                <div class="space-x-6 hidden sm:flex">
+                    <a href="">home</a>
+                    <a href="">link</a>
+                    <a href="">contact</a>
+                    <a href="">page</a>
+                    <a href="">about</a>
+                </div>
+                <button class="rounded-full bg-red-900 px-5 py-2 hover:bg-red-200 hover:text-white">
+                    Get Started
+                </button>
+                
+            </div>
+        </div>
+        <div id="mydiv" class="hidden bg-gray-100 sm:hidden">
+            <a class="block text-right" href="">contact</a>
+            <a class="block text-right" href="">home</a>
+            <a class="block text-right" href="">about</a>
+            <a class="block text-right" href="">page</a>
+            <a class="block text-right" href="">page</a>
+        </div>
+        <button onclick="toggle()" class="sm:hidden">
+                    <svg class="w-7 h-7 text-gray-700" fill="none" stroke="currentcolor" stroke-width="2"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4  18h16"/>
+                
+                </svg>
+                </button>
+    </nav>
+    <div class="grid sm:grid-cols-2 grid-cols-1 sm:mx-[150px] sm:mt-[80px]">
+        <div>
+            <h1 class="sm:text-[50px] text-[30px]">
+                <b>Bring everyone together to build better products</b>
+            </h1>
+            <p class="text-gray-600 sm:pt-[70px]">Mannage makes it simple for software teams to plan day-to-day tasks while keeping the larger team goals in view</p>
+            <button class="rounded-full bg-red-900 py-2 px-5 hover:bg-red-200 hover:text-white mt-[30px] mb-[30px] sm:mt-[70px]">
+                Get started
+            </button>
+        </div>
+        <div class="sm:my-[80px] sm:ml-[50px]">
+            <img src="IMG_20251217_172600_259.jpg" alt="" class="w-[600px] h-[350px]">
+        </div>
+    </div>
+    <div class="grid sm:grid-cols-2 grid-cols-1 justify-center sm:mx-[150px] sm:mt-[50px]">
+        <div class="text-center pb-[100px] sm:pb-[200px]">
+            <h1 class="sm:text-[50px] text-[30px] mt-[50px] sm:mt-[-20px]">
+                <b>
+                    what is different about manage?
+                </b>
+            </h1>
+            <p class="text-gray-600 sm:pt-[70px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi at fugiat facere ipsam vel autem, iure officia dolores, veritatis, adipisci impedit optio. Nesciunt minima, voluptates ab dicta placeat dolore officia!</p>
+        </div>
+        <div class="sm:ml-[50px]">
+            <div class="flex items-start gap-5">
+                <div class="w-48 h-10 flex items-center justify-center rounded-full bg-orange-500 text-white">01</div>
+                <div>
+                    <h3 class="text-lg">
+                    <b>track company wide progress</b>
+                    </h3>
+                    <p class="text-gray-900 leading-relaxed mt-2">
+                     Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam nulla itaque fugiat eius debitis ea tempora in molestias est optio? Natus quae quibusdam corrupti quas voluptates dignissimos quod ea doloremque? 
+                    </p>
+                </div>
+            </div>
+            <div class="flex items-start gap-5 mt-5">
+                <div class="w-48 h-10 flex items-center justify-center rounded-full bg-orange-500 text-white">01</div>
+                <div>
+                    <h3 class="text-lg">
+                    <b>track company wide progress</b>
+                    </h3>
+                    <p class="text-gray-900 leading-relaxed mt-2">
+                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui molestiae dolor nihil rerum repellat dolore necessitatibus. Molestiae obcaecati omnis delectus alias culpa! A ad id ex omnis explicabo maiores ullam. 
+                    </p>
+                </div>
+            </div>
+            <div class="flex items-start gap-5 mt-5">
+                <div class="w-48 h-10 flex items-center justify-center rounded-full bg-orange-500 text-white">01</div>
+                <div>
+                    <h3 class="text-lg">
+                    <b>track company wide progress</b>
+                    </h3>
+                    <p class="text-gray-900 leading-relaxed mt-2">
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Blanditiis aspernatur aut accusamus, porro, libero quae, sunt ex magni odit error mollitia iure eaque quam totam laboriosam fuga veritatis? Perferendis, odit.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h1 class="text-center sm:mt-[80px] font-bold text-[50px]">what is different about manage</h1>
+    <div class="grid sm:grid-cols-3 grid-cols-1 sm:mt-[100px] sm:mx-[150px] text-center gap-5">
+        
+        <div class="bg-gray-100 text center mt-[40px]">
+            <img src="IMG_20251210_221055_828.jpg" alt="" class="w-16 h-16 block mx-auto -mt-10">
+            <h1 class="font-bold text-[20px] mt-[30px]">person</h1>
+            <p class="mt-[30px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus at nihil dolorum tempore quis, dolores possimus hic vel perspiciatis, aspernatur iure! Voluptatum quaerat dolore illo! Enim, molestiae laboriosam? Veniam, blanditiis?</p>
+        </div>
+        <div class="bg-gray-100 text center mt-[40px]">
+            <img src="IMG_20251210_221055_828.jpg" alt="" class="w-16 h-16 block mx-auto -mt-10">
+            <h1 class="font-bold text-[20px] mt-[30px]">person</h1>
+            <p class="mt-[30px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus at nihil dolorum tempore quis, dolores possimus hic vel perspiciatis, aspernatur iure! Voluptatum quaerat dolore illo! Enim, molestiae laboriosam? Veniam, blanditiis?</p>
+        </div>
+        <div class="bg-gray-100 text center mt-[40px]">
+            <img src="IMG_20251210_221055_828.jpg" alt="" class="w-16 h-16 block mx-auto -mt-10">
+            <h1 class="font-bold text-[20px] mt-[30px]">person</h1>
+            <p class="mt-[30px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus at nihil dolorum tempore quis, dolores possimus hic vel perspiciatis, aspernatur iure! Voluptatum quaerat dolore illo! Enim, molestiae laboriosam? Veniam, blanditiis?</p>
+        </div>
+         
+
+    </div>
+    <div class="pb-[50px] text-center">
+            <button class="rounded-full block mx-auto bg-red-900 py-2 duration-[3s] px-5 hover:bg-red-200 hover:text-white mt-[30px] mb-[30px] sm:mt-[70px]">
+                Get started
+            </button>
+    </div>
+    <div class="w-full h-[150px] bg-orange-500 text-white sm:grid hidden items-center px-[100px]">
+        <h1 class="text-[40px] font-bold inline">
+            simlify how your team works today
+            <button class="rounded-full ml-[100px] bg-white text-orange-500 text-[20px]  py-2 duration-[3s] px-5 hover:bg-red-200 hover:text-white">
+                Get started
+            </button>
+        </h1>
+        
+    </div>
+    <div class="w-full h-auto bg-black grid sm:grid-cols-4 grid-cols-1 px-[50px] sm:px-[100px] items-center gap-5">
+        <div class="sm:pt-[20px] sm:pb-[80px]">
+            <div>
+                <img src="IMG_20251210_221053_858-removebg-preview.png" class="w-10 h-10" alt="">
+                <p class="text-white inline">cietra</p>
+            </div>
+            <i class="fab fa-facebook text-white"></i>
+            <i class="fab fa-youtube text-white ml-[10px]"></i>
+            <i class="fab fa-twitter text-white ml-[10px]"></i>
+            <i class="fab fa-pinterest text-white ml-[10px]"></i>
+            <i class="fab fa-instagram text-white ml-[10px]"></i>
+        </div>
+        <div class="text-white sm:pt-[80px] sm:pb-[80px]">
+            <h1 class="pb-[20px]">Home</h1>
+            <h1 class="pb-[20px]">Pricing</h1>
+            <h1 class="pb-[20px]">Products</h1>
+            <h1>About</h1>
+        </div>
+        <div class="text-white pt-[30px] pb-[80px]">
+             <h1 class="pb-[20px]">Careers</h1>
+            <h1 class="pb-[20px]">Community</h1>
+            <h1>Privacy Policy</h1>
+        </div>
+        <div class="sm:pt-[10px] sm:pb-[80px] pb-[50px]">
+            <input type="email" placeholder="Update in your inbox" class="rounded-full pl-2 py-2">
+            <button class="rounded-full bg-orange-500 px-4 py-2">go</button>
+        </div>
+
+    </div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        function toggle() {
+            document.getElementById("mydiv").classList.toggle("hidden");
+        }
+    </script>
+    
+</body>
+</html>
